@@ -1,0 +1,34 @@
+{
+  "transformer_from_scratch": {
+    "accuracy": 0.8695169910255117,
+    "precision": 0.9051705170517051,
+    "recall": 0.8266023709061684,
+    "f1": 0.8641041797941609,
+    "roc_auc": 0.9474001866073818
+  },
+  "project_4_baselines": {
+    "tfidf_logreg": {
+      "accuracy": 0.9044,
+      "roc_auc": 0.9655
+    },
+    "embedding_nn": {
+      "accuracy": 0.885,
+      "roc_auc": 0.956
+    }
+  },
+  "architecture": {
+    "vocab_size": 15000,
+    "seq_len": 200,
+    "embed_dim": 64,
+    "num_heads": 2,
+    "ff_dim": 128,
+    "num_blocks": 2,
+    "total_params": 1027009
+  },
+  "learning_rate_used": 0.0001,
+  "epochs_trained": 9,
+  "n_train": 39665,
+  "n_test": 9917,
+  "random_state": 42,
+  "trained_at": "2026-08-18T07:12:41"
+}

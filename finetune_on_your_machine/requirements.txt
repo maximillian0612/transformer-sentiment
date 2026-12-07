@@ -1,0 +1,7 @@
+# Separate from the main requirements.txt on purpose -- these are only
+# needed for finetune_distilbert.py, which you run on your own machine,
+# not for train.py or app.py. Keeping them apart means installing the
+# main project doesn't force a torch download you may not need.
+transformers==5.15.0
+accelerate==1.14.0
+torch==2.13.0
